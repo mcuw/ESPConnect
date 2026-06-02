@@ -1,11 +1,17 @@
 # Changelog
 
+## 1.2.0
+### Improvement
+- remove electron
+- use pnpm as package manager
+
 ## 1.1.25
 This desktop release includes the ESPImageServer Maker Tool and device connection fixes documented in the [1.1.24 changelog](https://github.com/thelastoutpostworkshop/ESPConnect/blob/v1.1.24/CHANGELOG.md#1124).
 
 ### Improvement
 - Added ESPImageServer to Maker Tools with a preview, a link to its repository, and a video tutorial.
 
+## 1.1.24
 ### Fixed
 - Extended ESP synchronization errors now show manual boot-mode guidance during connection and return to maintenance mode ([issue #178](https://github.com/thelastoutpostworkshop/ESPConnect/issues/178)).
 - Verify device communication before reporting "Connected" or "Ready to flash", preventing false success after communication or recovery failures while allowing responsive boards with blank flash or partition-read errors to connect ([issue #178](https://github.com/thelastoutpostworkshop/ESPConnect/issues/178)).
